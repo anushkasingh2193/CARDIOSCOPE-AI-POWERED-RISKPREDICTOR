@@ -1,0 +1,15 @@
+# Python files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model files (VERY IMPORTANT for your project)
+*.pkl
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
