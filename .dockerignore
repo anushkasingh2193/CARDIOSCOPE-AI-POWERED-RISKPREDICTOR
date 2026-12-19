@@ -1,0 +1,8 @@
+**
+!app.py
+!cardioscope/
+!cardioscope/**
+!requirements.txt
+!heart_attack_risk_model.pkl
+!model_metrics.json
+!Dockerfile

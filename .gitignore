@@ -7,6 +7,7 @@ __pycache__/
 
 # Model files (VERY IMPORTANT for your project)
 *.pkl
+!heart_attack_risk_model.pkl
 
 # Environment files
 .env
